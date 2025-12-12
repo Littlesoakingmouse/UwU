@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UwU</title>
+    <meta name="description"
+        content="Experience an interactive 3D Christmas tree made of shining stars with hand tracking technology">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <div class="container">
+        <div class="header">
+            <h1 class="title"> </h1>
+
+        </div>
+
+        <div class="video-container">
+            <video id="webcam" autoplay playsinline></video>
+            <canvas id="output-canvas"></canvas>
+        </div>
+
+        <div class="tree-container" id="tree-container">
+            <img id="surprise-img" src="mtam.png" alt="Surprise!" style="opacity: 0;">
+            <canvas id="tree-canvas"></canvas>
+        </div>
+
+        <div class="controls">
+            <button id="start-btn" class="btn">
+                <span class="btn-text">Start</span>
+            </button>
+            <button id="reset-btn" class="btn btn-secondary">
+                <span class="btn-text">Reset</span>
+            </button>
+        </div>
+
+        <div class="customization-panel">
+            <div class="custom-control">
+                <label for="img-upload" class="custom-label">📸 Surprise Image</label>
+                <input type="file" id="img-upload" accept="image/*" class="custom-input file-input">
+            </div>
+            <div class="custom-control">
+                <label for="color-picker" class="custom-label">🎨 Star Color</label>
+                <input type="color" id="color-picker" value="#ffd700" class="custom-input color-input">
+            </div>
+        </div>
+
+        <div class="info-panel">
+            <div class="status" id="status">Ready to start</div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/@mediapipe/camera_utils/camera_utils.js" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@mediapipe/drawing_utils/drawing_utils.js"
+        crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@mediapipe/hands/hands.js" crossorigin="anonymous"></script>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
